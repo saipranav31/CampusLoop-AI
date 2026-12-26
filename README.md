@@ -1,244 +1,145 @@
-# CampusLoop — AI-Powered Campus Service Management
+<div align="center">
 
-> One Campus. One Platform. Intelligent Services.
+# CampusLoop
 
-![ServiceNow](https://img.shields.io/badge/ServiceNow-Platform-62D84E?style=for-the-badge)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-Enabled-8A2BE2?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-Development-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Automation](https://img.shields.io/badge/Workflow-Automation-0078D4?style=for-the-badge)
-![Security](https://img.shields.io/badge/Role_Based-Security-DC3545?style=for-the-badge)
+### Intelligent Campus Services. Connected Experiences.
 
-**Developed by Team HackHive | BVC College of Engineering, Rajahmundry**
+An AI-powered enterprise application that transforms campus operations through intelligent automation, smart matching and secure digital service delivery.
 
-**HackNow — ServiceNow Hackathon in collaboration with TCS**
+![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-7C3AED?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Automation](https://img.shields.io/badge/Automation-2563EB?style=for-the-badge)
 
----
+**Team HackHive | BVC College of Engineering**
 
-## Project Overview
+**HackNow — In Collaboration with TCS**
 
-CampusLoop is an AI-powered enterprise application developed on the ServiceNow platform to digitalize campus operations through centralized service management and an intelligent Lost & Found system.
-
-The application combines agentic AI, weighted smart matching, automated approvals, QR-based accessibility, secure item handover and role-based dashboards within a unified digital ecosystem.
-
-| 6 Campus Services | 8 Custom Tables | 3 AI Agents |
-| :---: | :---: | :---: |
-| Intelligent Lost & Found | QR-Based Access | Secure Handover |
+</div>
 
 ---
 
-## Problem Statement & Our Solution
+## Overview
 
-| Existing Challenges | CampusLoop Solution |
+**CampusLoop** is a unified campus management application built on ServiceNow, integrating campus service requests and intelligent Lost & Found operations.
+
+The platform brings together AI agents, automated workflows, QR-based accessibility and secure ownership verification to connect students, campus staff and administrators within a single digital ecosystem.
+
+<div align="center">
+
+| Campus Services | Custom Tables | AI Agents | Configured Workflows |
+|:---:|:---:|:---:|:---:|
+| **6** | **8** | **3** | **5** |
+
+</div>
+
+---
+
+## The Challenge & Our Solution
+
+| Challenge | CampusLoop Solution |
 |---|---|
-| Manual paperwork and long queues | Centralized digital service requests |
-| Fragmented campus departments | Unified service management platform |
-| Difficulty recovering lost belongings | Intelligent Lost & Found matching |
-| Manual item categorization | AI-powered automatic tagging |
-| Unclear matching results | AI-generated match explanations |
-| Unauthorized ownership claims | Staff verification and secure handover codes |
-| Manual approvals and task assignments | Automated workflows and approval routing |
-| Limited operational visibility | Role-based dashboards and tracking |
-| Difficulty accessing campus services | Single QR-based service gateway |
+| Fragmented campus services and paperwork | Unified digital service gateway |
+| Difficulty recovering lost belongings | Intelligent weighted matching engine |
+| Manual categorization and claim review | Specialized AI agents |
+| Unauthorized item collection | Secure six-digit handover verification |
+| Delayed approvals and departmental coordination | Configurable workflow automation |
+| Limited accessibility and operational visibility | QR gateway and role-based dashboards |
 
 ---
 
 ## Application Showcase
 
-### 1. End-to-End Working Demonstration
+### End-to-End Working Demonstration
 
-Explore the complete application lifecycle, including campus service requests, intelligent Lost & Found, AI agents, smart matching, automated approvals, claim verification and secure item handover.
+Experience the complete CampusLoop lifecycle, from service request submission and intelligent item matching to AI-assisted claim processing, automated approvals and secure handover.
 
 FIRST_VIDEO_URL
 
-### 2. Frontend & User Experience
+### Frontend & User Experience
 
-Explore the application interfaces, Student Portal, Staff Workspace, Admin Command Center, interactive dashboards and role-based navigation developed using ServiceNow UI Builder.
+Explore our Student Portal, Staff Workspace and Admin Command Center, showcasing role-based navigation, interactive dashboards and unified campus accessibility.
 
 SECOND_VIDEO_URL
 
 ---
 
-## Core Application Modules
+## Application Workflow
 
-### Campus Service Request Management
+```mermaid
+flowchart TD
 
-A centralized request management system supporting six configurable campus services.
+    A["CampusLoop<br/>Student Portal · QR Gateway"]
+    A --> B["Campus Services"]
+    A --> C["Intelligent Lost & Found"]
 
-| Service | Functionality |
-|---|---|
-| Bonafide Certificate | Academic certificate requests |
-| ID Card Replacement | Replacement of lost or damaged ID cards |
-| Hostel Issue | Hostel-related service requests |
-| Transport Pass | Campus transport pass requests |
-| Library Clearance | Library clearance processing |
-| Course Registration | Academic course registration requests |
+    B --> D["Request Submission<br/>Dynamic Service Forms"]
+    D --> E["Request Matrix<br/>Routing & Approvals"]
+    E --> F["Department Fulfillment<br/>Request Completion"]
 
-All services are managed through a centralized Request Matrix, enabling configurable approvals, departmental routing, task assignments and request tracking.
+    C --> G["Lost / Found Reporting<br/>AI Auto Tagging"]
+    G --> H["Weighted Smart Matching<br/>AI Match Explanation"]
+    H --> I["Ownership Claim<br/>AI Claim Summarization"]
+    I --> J["Staff Verification<br/>Approval & Reservation"]
+    J --> K["Six-Digit Code<br/>Secure Handover"]
 
-### Intelligent Lost & Found
+    F --> L["Centralized Monitoring<br/>Notifications · Status · Dashboards"]
+    K --> L
 
-- Lost and found item reporting
-- AI-powered item categorization
-- Weighted matching engine
-- Privacy-controlled matching results
-- Ownership claim submission
-- AI-assisted claim review
-- Secure item reservation and handover
-- Automated notifications and custody tracking
+    classDef access fill:#172554,stroke:#3B82F6,color:#FFFFFF,stroke-width:2px;
+    classDef service fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:1.5px;
+    classDef ai fill:#EDE9FE,stroke:#8B5CF6,color:#4C1D95,stroke-width:1.5px;
+    classDef security fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:1.5px;
+    classDef success fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:1.5px;
+
+    class A access;
+    class B,D,E,F service;
+    class C,G,H,I ai;
+    class J,K security;
+    class L success;
+```
 
 ---
 
-## Key Innovations
+## Engineering & Innovation
 
-### 1. Agentic AI Integration
+### Agentic AI
 
-Three specialized AI agents enrich application records and assist students and staff throughout the Lost & Found lifecycle.
+Three specialized AI agents assist the Lost & Found lifecycle, transforming unstructured information into actionable insights.
 
-| AI Agent | Responsibility |
+| AI Agent | Implemented Capability |
 |---|---|
-| CL Auto Tag | Automatically categorizes reported items |
-| CL Match Explainer | Generates understandable explanations for potential matches |
-| CL Claim Summarizer | Summarizes claim information to assist authorized staff during ownership verification |
+| **CL Auto Tag** | Intelligent item categorization |
+| **CL Match Explainer** | Human-readable explanations for potential matches |
+| **CL Claim Summarizer** | AI-assisted claim review and decision support |
 
-```mermaid
-flowchart LR
-    A["Item Report"] --> B["CL Auto Tag"]
-    B --> C["Smart Matching Engine"]
-    C --> D["CL Match Explainer"]
-    D --> E["Claim Submission"]
-    E --> F["CL Claim Summarizer"]
-    F --> G["Staff Verification"]
-    G --> H["Secure Handover"]
-```
+AI assists the verification process while ownership approval remains under authorized human control.
 
-AI agents assist categorization, explanation and decision support, while final ownership approval remains under authorized human control.
+### Intelligent Matching Engine
 
-### 2. Intelligent Matching Engine
+A weighted matching algorithm evaluates lost and found records using three parameters.
 
-CampusLoop uses a weighted scoring mechanism to identify potential matches between lost and found items.
-
-| Matching Parameter | Weight |
+| Matching Parameter | Contribution |
 |---|---:|
 | Item Category | 40% |
-| Campus Location / Zone | 35% |
+| Campus Location | 35% |
 | Date Compatibility | 25% |
-| **Total** | **100%** |
 
-**Strong Match Threshold: 75/100**
+**Strong Match Threshold — 75/100**
 
-```mermaid
-flowchart TD
-    A["Lost Item Record"] --> C["Weighted Matching Engine"]
-    B["Found Item Record"] --> C
+The engine combines deterministic scoring with AI-generated explanations to support transparent and privacy-controlled matching.
 
-    C --> D["Category - 40%"]
-    C --> E["Location - 35%"]
-    C --> F["Date - 25%"]
+### Secure Digital Handover
 
-    D --> G["Calculate Match Score"]
-    E --> G
-    F --> G
+An ownership verification mechanism combining claim approval, item reservation, six-digit code generation, server-side validation and controlled state transitions.
 
-    G --> H{"Score >= 75?"}
-    H -->|Yes| I["Strong Match"]
-    H -->|No| J["Below Strong Match Threshold"]
+### QR-Based Accessibility
 
-    I --> K["AI Match Explanation"]
-    K --> L["Privacy-Controlled Match Result"]
-```
+A single QR code connects users to the CampusLoop Services Gateway, providing convenient access to campus services, item reporting and claim submission.
 
-The matching score identifies potential matches without automatically establishing item ownership.
+### Configurable Service Automation
 
-### 3. QR-Based Campus Accessibility
-
-A single QR gateway provides convenient access to CampusLoop services without requiring users to manually navigate multiple application modules.
-
-```mermaid
-flowchart LR
-    A["Scan CampusLoop QR"] --> B["Campus Services Gateway"]
-    B --> C["Report Lost Item"]
-    B --> D["Report Found Item"]
-    B --> E["Submit Claim"]
-    B --> F["Campus Service Requests"]
-```
-
-**Implementation:** QR generation using JavaScript and jQuery QR Code integration, connected to the CampusLoop service gateway.
-
-### 4. Secure Six-Digit Handover
-
-CampusLoop implements a controlled item recovery process to prevent unauthorized collection of recovered belongings.
-
-```mermaid
-flowchart LR
-    A["Claim Approved"] --> B["Reserve Item"]
-    B --> C["Generate Six-Digit Code"]
-    C --> D["Notify Claimant"]
-    D --> E["Staff Code Verification"]
-    E --> F{"Valid Code?"}
-    F -->|Yes| G["Complete Handover"]
-    F -->|No| H["Reject Attempt"]
-```
-
-The handover mechanism uses server-side validation, claim state controls, duplicate claim prevention and automated record updates.
-
----
-
-## End-to-End Application Workflow
-
-```mermaid
-flowchart TD
-    A["Student Accesses CampusLoop"] --> B["Student Portal / QR Gateway"]
-
-    B --> C{"Select Application Module"}
-
-    C -->|Campus Services| D["Select Service"]
-    D --> E["Submit Service Request"]
-    E --> F["Request Matrix Lookup"]
-    F --> G{"Approval Required?"}
-
-    G -->|Yes| H["Department Approval"]
-    H --> I{"Approved?"}
-    I -->|No| J["Reject and Update Request"]
-    I -->|Yes| K["Assign Fulfillment Task"]
-
-    G -->|No| K
-    K --> L["Department Processes Request"]
-    L --> M["Complete Service Request"]
-    M --> N["Update Status and Notify Student"]
-
-    C -->|Lost and Found| O["Report Lost or Found Item"]
-    O --> P["AI-Assisted Item Tagging"]
-    P --> Q["Weighted Smart Matching"]
-    Q --> R{"Strong Match Found?"}
-
-    R -->|No| S["Maintain Item Record"]
-    R -->|Yes| T["AI Match Explanation"]
-
-    T --> U["Student Submits Claim"]
-    U --> V["AI Claim Summarization"]
-    V --> W["Authorized Staff Review"]
-
-    W --> X{"Ownership Verified?"}
-    X -->|No| Y["Reject Claim"]
-    X -->|Yes| Z["Approve and Reserve Item"]
-
-    Z --> AA["Generate Secure Handover Code"]
-    AA --> AB["Notify Claimant"]
-    AB --> AC["Desk Staff Verify Code"]
-
-    AC --> AD{"Code Valid?"}
-    AD -->|No| AE["Reject Verification Attempt"]
-    AE --> AC
-
-    AD -->|Yes| AF["Complete Item Handover"]
-    AF --> AG["Update Claim and Item Status"]
-
-    N --> AH["Administrative Monitoring"]
-    AG --> AH
-    S --> AH
-    J --> AH
-    Y --> AH
-```
+A centralized Request Matrix manages service-specific approval requirements, departmental routing and fulfillment without requiring separate workflows for every campus service.
 
 ---
 
@@ -247,281 +148,132 @@ flowchart TD
 ```mermaid
 flowchart TD
 
-    subgraph ACCESS["User Access Layer"]
-        A["Students"]
-        B["Campus Staff"]
-        C["Administrators"]
-        D["QR Gateway"]
-    end
+    A["Experience Layer<br/>Student Portal · Staff Workspace · Admin"]
+    B["UI Builder<br/>Record Producers · QR Gateway"]
 
-    subgraph FRONTEND["Presentation Layer"]
-        E["Student Portal"]
-        F["Staff Workspace"]
-        G["Admin Command Center"]
-        H["UI Builder / Record Producers"]
-    end
+    A --> B
 
-    subgraph BACKEND["Application Logic Layer"]
-        I["Business Rules"]
-        J["Script Includes"]
-        K["Client Scripts and UI Policies"]
-        L["Smart Matching Engine"]
-    end
+    B --> C["Application Logic<br/>JavaScript · Business Rules · Script Includes"]
 
-    subgraph AUTOMATION["Workflow Automation Layer"]
-        M["Universal Service Flow"]
-        N["Claim and Match Enrichment"]
-        O["Scheduled Automations"]
-        P["Approvals and Notifications"]
-    end
+    C --> D["Intelligence Layer<br/>3 AI Agents · Smart Matching"]
+    C --> E["Automation Layer<br/>Flows · Approvals · Notifications"]
 
-    subgraph AI["Agentic AI Layer"]
-        Q["CL Auto Tag"]
-        R["CL Match Explainer"]
-        S["CL Claim Summarizer"]
-    end
+    D <--> E
 
-    subgraph DATABASE["ServiceNow Data Layer"]
-        T["8 Custom Tables"]
-        U["Native Task and User Tables"]
-        V["Table Relationships and Indexes"]
-    end
+    D --> F["ServiceNow Data Layer<br/>8 Custom Tables · Task Extensions"]
+    E --> F
 
-    subgraph SECURITY["Security Layer"]
-        W["Role-Based Access"]
-        X["Record and Field ACLs"]
-        Y["Claim and Handover Validation"]
-    end
+    G["Security & Governance<br/>ACLs · Roles · State Validation"]
 
-    A --> E
-    D --> E
-    B --> F
-    C --> G
+    G -.-> B
+    G -.-> C
+    G -.-> F
 
-    E --> H
-    F --> H
-    G --> H
+    classDef experience fill:#172554,stroke:#3B82F6,color:#FFFFFF,stroke-width:2px;
+    classDef frontend fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:1.5px;
+    classDef logic fill:#CCFBF1,stroke:#0D9488,color:#134E4A,stroke-width:1.5px;
+    classDef intelligence fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95,stroke-width:1.5px;
+    classDef automation fill:#FFEDD5,stroke:#EA580C,color:#7C2D12,stroke-width:1.5px;
+    classDef database fill:#DCFCE7,stroke:#16A34A,color:#14532D,stroke-width:1.5px;
+    classDef security fill:#FCE7F3,stroke:#DB2777,color:#831843,stroke-width:1.5px;
 
-    H --> BACKEND
-    BACKEND --> AUTOMATION
-    AUTOMATION <--> AI
-
-    BACKEND --> DATABASE
-    AUTOMATION --> DATABASE
-
-    SECURITY -.-> FRONTEND
-    SECURITY -.-> BACKEND
-    SECURITY -.-> DATABASE
+    class A experience;
+    class B frontend;
+    class C logic;
+    class D intelligence;
+    class E automation;
+    class F database;
+    class G security;
 ```
 
 ---
 
-## Application Development & Implementation
+## What We Built
 
-| Application Layer | What We Developed |
+| Application Layer | Technical Implementation |
 |---|---|
-| Database Architecture | Eight custom tables, reference relationships, Task extensions and database indexes |
-| Backend Development | Business Rules, Script Includes, Glide API and server-side validations |
-| Client-Side Logic | Client Scripts, UI Policies and dynamic form behavior |
-| Artificial Intelligence | Three specialized AI agents for tagging, explanations and summarization |
-| Matching Engine | Weighted scoring and strong-match identification |
-| Workflow Automation | Service routing, approvals, claim enrichment and scheduled workflows |
-| Security | Role-based permissions, record-level ACLs and field-level privacy |
-| Frontend Development | UI Builder pages, dashboards, record producers and navigation |
-| QR Integration | Centralized QR generation and campus service accessibility |
-| Notifications | Automated approval and claim-related email notifications |
-| Data Management | CSV imports and transform maps |
-| Application Testing | Role impersonation and functional validation |
+| **Data Architecture** | 8 custom tables, Task extensions, reference relationships, database indexes and CSV transform maps |
+| **Backend Engineering** | Business Rules, Script Includes, Glide API, claim validation and weighted matching |
+| **Artificial Intelligence** | 3 specialized AI agents integrated with application workflows |
+| **Workflow Automation** | Configurable service routing, approvals, claim enrichment and scheduled automation |
+| **Frontend Engineering** | UI Builder dashboards, record producers, dynamic forms and role-based navigation |
+| **Security** | Record-level and field-level ACLs, duplicate claim prevention and secure handover validation |
+| **Application Integration** | QR gateway, email notifications and automated record updates |
+| **Quality Assurance** | Role impersonation, functional testing and access validation |
+
+### Data Model
+
+`Campus Location` · `Request Matrix` · `Lost Item` · `Found Item` · `Claim` · `Service Request Task` · `Match` · `Activity Log`
+
+### Workflow Automation
+
+| Automation | Purpose |
+|---|---|
+| Universal Service Flow | Centralized request routing and fulfillment |
+| Claim & Match AI Enrichment | Intelligent matching and AI-assisted claim processing |
+| 30-Day Unclaimed Escalation | Automated escalation of unclaimed items |
+| Weekly Loss Hotspot Digest | Periodic insights into item-loss patterns |
+| Nightly Re-Match | Scheduled matching re-evaluation — configured, currently inactive in the last recorded setup |
 
 ---
 
-## Database Architecture
+## Role-Based Application Experience
 
-The application uses eight custom tables, integrated with native ServiceNow platform capabilities.
-
-| Custom Table | Purpose |
-|---|---|
-| Campus Location | Campus locations and zones |
-| Request Matrix | Service configuration and routing |
-| Lost Item | Reported lost belongings |
-| Found Item | Recovered items and custody information |
-| Claim | Ownership claim lifecycle |
-| Service Request Task | Campus service request processing |
-| Match | Matching scores and explanations |
-| Activity Log | Operational activity tracking |
-
-The Claim and Service Request Task tables extend the native ServiceNow Task table.
-
-```mermaid
-flowchart TD
-    A["Native Task Table"] -->|Extends| B["Claim"]
-    A -->|Extends| C["Service Request Task"]
-
-    D["Campus Location"] --> E["Lost Item"]
-    D --> F["Found Item"]
-
-    E --> G["Match"]
-    F --> G
-
-    G --> B
-    H["Request Matrix"] --> C
-
-    B --> I["Activity Log"]
-    C --> I
-```
-
----
-
-## Workflow Automation
-
-| Workflow | Functionality |
-|---|---|
-| Universal Service Flow | Configurable service routing, approvals and fulfillment |
-| Claim & Match AI Enrichment | Smart matching and AI-assisted claim processing |
-| 30-Day Unclaimed Escalation | Escalates items remaining unclaimed for the configured period |
-| Weekly Loss Hotspot Digest | Generates periodic summaries of campus item-loss patterns |
-| Nightly Re-Match | Configured scheduled re-evaluation of item matches; inactive in the last recorded configuration |
-
-The automation layer reduces manual coordination between students, campus departments and authorized staff.
-
----
-
-## Business Logic & Security
-
-| Implementation | Responsibility |
-|---|---|
-| CampusLoopHandoverUtils | Secure handover code generation and supporting logic |
-| Claim Approval Rules | Claim approval and item reservation |
-| Claim Cancellation Rules | Controlled cancellation and related record updates |
-| Handover Validation Rules | Server-side code verification |
-| Claim Completion Rules | Final claim and item status updates |
-| State Guard | Prevents unauthorized or invalid state transitions |
-| Duplicate Claim Check | Prevents duplicate active claims |
-| Access Control Lists | Restricts unauthorized record and field access |
-| UI Policies | Controls service-specific form visibility and mandatory fields |
-
-Sensitive ownership details, private identification information and internal custody information are protected through role-based access controls.
-
----
-
-## Frontend & User Interfaces
-
-```mermaid
-flowchart TD
-    A["CampusLoop Welcome Page"]
-
-    A --> B["Student Portal"]
-    A --> C["Staff Workspace"]
-    A --> D["Admin Command Center"]
-
-    B --> E["Campus Services"]
-    B --> F["Lost and Found Reporting"]
-    B --> G["My Claims and Requests"]
-
-    C --> H["Claim Review"]
-    C --> I["Custody Management"]
-    C --> J["Service Request Management"]
-    C --> K["Approvals"]
-
-    D --> L["Operational Monitoring"]
-    D --> M["Service and Claim Visibility"]
-    D --> N["Administrative Dashboards"]
-```
-
-| Interface | Responsibilities |
-|---|---|
-| Student Portal | Report items, submit requests and claims, track status |
-| Staff Workspace | Review claims, manage custody and process service requests |
-| Approvals Dashboard | Display assigned approval records |
-| Admin Command Center | Centralized administrative and operational visibility |
-| QR Services Gateway | Convenient access to campus services |
+| Student Portal | Staff Workspace | Admin Command Center |
+|---|---|---|
+| Campus service requests | Claim verification | Operational monitoring |
+| Lost & Found reporting | Custody management | Centralized visibility |
+| Ownership claims | Request fulfillment | Administrative oversight |
+| Request and claim tracking | Approval records | Application management |
 
 ---
 
 ## Technology Stack
 
-| Category | Technologies |
+![ServiceNow](https://img.shields.io/badge/ServiceNow-Studio-62D84E?style=flat-square)
+![AI Agent Studio](https://img.shields.io/badge/AI_Agent-Studio-7C3AED?style=flat-square)
+![Now Assist](https://img.shields.io/badge/Now-Assist-9333EA?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Glide API](https://img.shields.io/badge/Glide-API-0891B2?style=flat-square)
+![UI Builder](https://img.shields.io/badge/UI-Builder-2563EB?style=flat-square)
+![Flow Designer](https://img.shields.io/badge/Flow-Designer-EA580C?style=flat-square)
+![Business Rules](https://img.shields.io/badge/Business-Rules-475569?style=flat-square)
+![Script Includes](https://img.shields.io/badge/Script-Includes-475569?style=flat-square)
+![ACLs](https://img.shields.io/badge/Access-Control-DC2626?style=flat-square)
+![QR Code](https://img.shields.io/badge/QR-Integration-0D9488?style=flat-square)
+
+---
+
+## Operational Value
+
+- Unified access to essential campus services.
+- Reduced manual coordination through automated routing.
+- Intelligent and explainable Lost & Found matching.
+- Secure, controlled and traceable item recovery.
+- AI-assisted decision-making with human oversight.
+- Centralized operational visibility across campus departments.
+
+---
+
+## Meet Team HackHive
+
+| Team Member | Role & Contribution |
 |---|---|
-| Application Platform | ServiceNow |
-| Application Development | ServiceNow Studio, Scoped Applications |
-| Artificial Intelligence | AI Agent Studio, Agentic AI, Now Assist |
-| Programming | JavaScript, Glide API |
-| Backend | Business Rules, Script Includes |
-| Frontend | UI Builder, Record Producers, Client Scripts, UI Policies |
-| Workflow Automation | Flow Designer, Workflow Studio |
-| Database | ServiceNow Tables, References, Task Extensions, Database Indexes |
-| Security | ACLs, Roles, Groups, Field-Level Security |
-| Data Integration | Import Sets, Transform Maps, CSV |
-| QR Integration | JavaScript, jQuery QR Code |
-| Testing | User Impersonation, Functional Testing |
-
----
-
-## Operational Benefits
-
-- Centralized campus service accessibility
-- Reduced dependency on manual paperwork
-- Simplified departmental coordination
-- Intelligent identification of potential item matches
-- AI-assisted ownership claim review
-- Improved protection of sensitive information
-- Controlled and traceable item handover
-- Transparent service request and claim tracking
-- Configurable service routing and automation
-- Improved administrative visibility
-
----
-
-## Team HackHive
+| **Pedaprolu Sai Pranav** | Team Lead — Solution Architecture, AI Agent Development, Application Integration & Project Coordination |
+| **Kesanakurthi Mani Deepika** | Backend Developer — Database Architecture, Business Logic, Smart Matching & Platform Security |
+| **Akula Bala Ayyappa Swami Naidu** | Frontend Developer — UI/UX, UI Builder, Role-Based Dashboards & QR Integration |
+| **Konapakula Bhavani Vignesh** | Workflow Developer — Workflow Automation, Approvals, Task Routing & Scheduled Automations |
 
 **BVC College of Engineering, Rajahmundry**
-
-| Team Member | Role | Individual Contributions |
-|---|---|---|
-| Pedaprolu Sai Pranav | Team Lead & AI Developer | Solution architecture, project coordination, AI agent development and application integration |
-| Kesanakurthi Mani Deepika | Backend & Security Developer | Database architecture, Business Rules, smart matching, ACLs and backend validation |
-| Akula Bala Ayyappa Swami Naidu | Frontend & UI/UX Developer | UI Builder, student and staff interfaces, dashboards, navigation and QR integration |
-| Konapakula Bhavani Vignesh | Workflow Automation Developer | Service workflows, approval routing, task automation, scheduled workflows and notifications |
-
----
-
-## Technical Capabilities Demonstrated
-
-This project demonstrates practical experience in:
-
-- Enterprise application architecture and development
-- Agentic AI integration and AI-assisted decision support
-- ServiceNow scoped application development
-- Relational database design and data management
-- Server-side and client-side JavaScript development
-- Business process and workflow automation
-- Role-based security and privacy protection
-- Enterprise UI/UX development
-- Application integration and functional testing
-- Collaborative software development
-
----
-
-## Project Information
-
-| Detail | Information |
-|---|---|
-| Project | CampusLoop |
-| Team | HackHive |
-| Institution | BVC College of Engineering, Rajahmundry |
-| Event | HackNow — ServiceNow Hackathon in collaboration with TCS |
-| Platform | ServiceNow |
-| Domain | AI-Powered Enterprise Application Development |
-| Application Type | Campus Service Management & Intelligent Lost and Found |
 
 ---
 
 <div align="center">
 
-### CampusLoop
+## CampusLoop
 
-**Connecting Students. Simplifying Services. Transforming Campus Operations.**
+**Built with Intelligence. Designed for People.**
 
-Developed by **Team HackHive**
+Developed by Team HackHive
 
 </div>
