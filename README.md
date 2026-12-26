@@ -54,13 +54,16 @@ The platform brings together AI agents, automated workflows, QR-based accessibil
 
 Experience the complete CampusLoop lifecycle, from service request submission and intelligent item matching to AI-assisted claim processing, automated approvals and secure handover.
 
-FIRST_VIDEO_URL
+
+https://github.com/user-attachments/assets/ded38e80-54c6-4ccb-84ea-3e3b90a686fc
+
 
 ### Frontend & User Experience
 
 Explore our Student Portal, Staff Workspace and Admin Command Center, showcasing role-based navigation, interactive dashboards and unified campus accessibility.
 
-SECOND_VIDEO_URL
+
+https://github.com/user-attachments/assets/d1e6d0a9-0902-4f6e-a8ac-d6c002998d1a
 
 ---
 
